@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://imgur.com/nWbZvFc.jpg" width="1080" title="SMXmenu">
+  <img src="https://i.imgur.com/1nla5M2.jpeg" width="1080" title="SMXmenu">
 </p>
 
-## **v2.2.3.1**
+## **v2.5.23.1**
 
 `Branch: Current Development - Released: Upcoming`
 
@@ -13,11 +13,29 @@
 ### UPDATES:
 
 ### WORK IN PROGRESS:
-- Currently modding: The General Options.
-  - Next up: The Video Options.
+- Currently modding: The Audio Options.
   - Next up: The Audio Options.
   - Next up: The Player Profile.
   - Next up: SCore Support.
+  - Next up: Mouse & Keyboard Controls.
+
+
+---
+
+
+## **v2.5.23.0**
+
+`Branch: Stable Release - Released: 13.01.2026`
+
+### CHANGES:
+- The General Options Menu has been modded to fit the SMXmenu theme.
+- The Video Options Menu has been modded to fit the SMXmenu theme.
+- Added an indicator to show where the bigger bag mods settings can be found when installing Gears.
+
+### FIXES:
+- Updated to match 2.5 settings and options.
+  
+### UPDATES:
 
 
 ---
