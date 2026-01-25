@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/1nla5M2.jpeg" width="1080" title="SMXmenu">
 </p>
 
-## **v2.5.23.1**
+## **v2.5.27.1**
 
 `Branch: Current Development - Released: Upcoming`
 
@@ -18,6 +18,23 @@
   - Next up: The Player Profile.
   - Next up: SCore Support.
   - Next up: Mouse & Keyboard Controls.
+
+
+---
+
+
+## **v2.5.27.0**
+
+`Branch: Stable Release - Released: 25.01.2025`
+
+### CHANGES:
+- Moved the Ingame Debug Menu a bit as it clashed with SMX artwork.
+- The ServerInfoWindow has been modified to fix the SMX theme.
+  - In addition it's features have been expanded and an SMX issues window has been added. Please check this one out if you have issues before coming looking for support. We will add more here in the next versions.
+    
+### FIXES:
+
+### UPDATES:
 
 
 ---
