@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/1nla5M2.jpeg" width="1080" title="SMXmenu">
 </p>
 
-## **v2.5.27.1**
+## **v2.6.14.1**
 
 `Branch: Current Development - Released: Upcoming`
 
@@ -13,12 +13,32 @@
 ### UPDATES:
 
 ### WORK IN PROGRESS:
-- Currently modding: The Audio Options.
-  - Next up: The Audio Options.
-  - Next up: The Player Profile.
+- Currently modding: The Player Profile.
+  - Next up: The Character Creation windows.
   - Next up: SCore Support.
-  - Next up: Mouse & Keyboard Controls.
+  - Next up: The Discord Window.
+  - Next up: The Controller Window.
+  
 
+---
+
+
+## **v2.6.14.0**
+
+`Branch: Current Development - Released: 20.04.2026`
+
+### CHANGES:
+- The Audio Options window has been modified to fit the SMX theme.
+- The Mouse & Keyboard Control window has been modified to fit the SMX theme.
+- The Keybinding window has been modified to fit the SMX theme.
+- Experimental code has been added to the Audio, Video and General Options windows to try and cater for ultrawide resolutions. Needs testing!
+  
+### FIXES:
+
+### UPDATES:
+- The Video Options window has been modified with some experimental code for ultrawide.
+- The General Options window has been modified with some experimental code for ultrawide.
+  
 
 ---
 
@@ -29,7 +49,7 @@
 
 ### CHANGES:
 - Moved the Ingame Debug Menu a bit as it clashed with SMX artwork.
-- The ServerInfoWindow has been modified to fix the SMX theme.
+- The ServerInfoWindow has been modified to fit the SMX theme.
   - In addition it's features have been expanded and an SMX issues window has been added. Please check this one out if you have issues before coming looking for support. We will add more here in the next versions.
     
 ### FIXES:
