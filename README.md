@@ -23,27 +23,6 @@ For the 3.x versions of the game. Download: [SMX 3.0](https://github.com/Sirilli
 ---
 
 
-## **v2.6.14.1**
-
-`Branch: Current Development - Released: Upcoming`
-
-### CHANGES:
-
-### FIXES:
-
-### UPDATES:
-
-### WORK IN PROGRESS:
-- Currently modding: The Player Profile.
-  - Next up: The Character Creation windows.
-  - Next up: SCore Support.
-  - Next up: The Discord Window.
-  - Next up: The Controller Window.
-  
-
----
-
-
 ## **v2.6.14.0**
 
 `Branch: Current Development - Released: 20.04.2026`
