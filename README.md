@@ -2,6 +2,27 @@
   <img src="https://i.imgur.com/1nla5M2.jpeg" width="1080" title="SMXmenu">
 </p>
 
+## **v3.5.16.558**
+
+`Branch: Stable Release - Released: 18.12.2026`
+
+For the 3.x versions of the game. Download: [SMX 3.0](https://github.com/Sirillion/SMX-3.0/releases)
+
+### CHANGES:
+- The main menu and the in-game menu stay at the screen edges whatever the UI margin.
+- The menu background film keeps its full size with any UI margin or UI size.
+
+### FIXES:
+- Fixed the top band of the message boxes and Editing Tools dropping down with a UI margin.
+- Fixed the DLC cards moving up with a smaller UI size.
+
+### UPDATES:
+- Updated for 7 Days to Die V3.5 (b16).
+
+
+---
+
+
 ## **v2.6.14.1**
 
 `Branch: Current Development - Released: Upcoming`
